@@ -1,0 +1,7940 @@
+{
+ "scenario": "PHP_CWE-434",
+ "vocab": [
+  "recvfrom",
+  "fcntl",
+  "poll",
+  "lstat",
+  "sendto",
+  "setsockopt",
+  "close",
+  "access",
+  "getcwd",
+  "futex",
+  "munmap",
+  "stat",
+  "setitimer",
+  "fstat",
+  "read",
+  "open",
+  "brk",
+  "lseek",
+  "mmap",
+  "chdir",
+  "accept",
+  "shutdown",
+  "io_getevents",
+  "socket",
+  "connect",
+  "getsockopt",
+  "gettid",
+  "getpeername",
+  "write",
+  "writev",
+  "times",
+  "__other__"
+ ],
+ "d": 32,
+ "scaler": {
+  "min": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   4.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "max": [
+   1707.0,
+   1325.0,
+   1387.0,
+   1174.0,
+   676.0,
+   500.0,
+   488.0,
+   389.0,
+   393.0,
+   307.0,
+   195.0,
+   289.0,
+   284.0,
+   299.0,
+   333.0,
+   273.0,
+   334.0,
+   196.0,
+   380.0,
+   142.0,
+   120.0,
+   100.0,
+   29.0,
+   115.0,
+   100.0,
+   100.0,
+   100.0,
+   100.0,
+   156.0,
+   154.0,
+   154.0,
+   942.0
+  ]
+ },
+ "recordings": [
+  {
+   "split": "train",
+   "recording": "abundant_allen_1509",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "abundant_booth_3535",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "abundant_dhawan_3588",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "abundant_leavitt_1702",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "abundant_lumiere_9701",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "abundant_williamson_4834",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "abundant_yalow_2498",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "abundant_yonath_7309",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "acidic_dewdney_3605",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "acidic_euler_6163",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "acidic_rubin_4612",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "acidic_taussig_7931",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "aggressive_antonelli_7128",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "aggressive_franklin_3950",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "aggressive_wozniak_6595",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "agreeable_keldysh_9038",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "agreeable_neumann_5695",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "alive_greider_4635",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "alive_matsumoto_8027",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "ambitious_almeida_2879",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "ambitious_antonelli_5103",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "ambitious_einstein_3825",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "ambitious_joliot_5058",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "ambitious_mirzakhani_8325",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "ambitious_wright_4213",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "angry_goldwasser_2266",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "angry_ride_3030",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "ashy_ardinghelli_9215",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "ashy_lalande_8294",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "ashy_shtern_2318",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "attractive_mestorf_1623",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "attractive_poincare_7060",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bald_hertz_3252",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bald_lehmann_4919",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bald_mccarthy_8721",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "beautiful_kalam_2754",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "beautiful_shtern_8182",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "better_burnell_7368",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bewildered_aryabhata_3748",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bewildered_babbage_2945",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bewildered_bassi_3935",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bewildered_faraday_9140",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bewildered_gates_6444",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bewildered_keldysh_8057",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bewildered_roentgen_9348",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "big_almeida_4786",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "big_austin_6603",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "big_bardeen_8741",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "big_ganguly_4990",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "big_hellman_8705",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "big_jennings_2034",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "big_jones_2683",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "big_raman_9315",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "big_vaughan_7095",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "billions_allen_9644",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "billions_keller_5236",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "billions_lehmann_7939",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bitter_austin_2551",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bitter_black_9271",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bitter_einstein_7220",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bitter_hoover_6785",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bitter_northcutt_9200",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "black_dhawan_4988",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "black_elbakyan_3836",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "black_shannon_7101",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "black_sutherland_8704",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "blue_banzai_7001",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "blue_moore_4428",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "blue_robinson_3884",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "blue_snyder_7761",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "brave_dijkstra_4479",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "brave_ganguly_8800",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "brave_jones_6200",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "breezy_pike_8281",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "breezy_wright_4596",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "breezy_zhukovsky_2998",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "brief_ptolemy_3058",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "broad_antonelli_1983",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "broad_beaver_9760",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "broad_germain_2940",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "broad_solomon_2528",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bumpy_agnesi_3110",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bumpy_mcclintock_5896",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "bumpy_rubin_2066",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "calm_brown_7991",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "calm_chaum_7834",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "calm_ellis_9489",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "calm_goodall_8928",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "calm_mclean_6353",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "calm_taussig_6590",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "careful_bohr_2471",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "careful_darwin_9382",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "careful_grothendieck_1162",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "careful_jackson_4681",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "careful_zhukovsky_6941",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "chilly_engelbart_8675",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "chilly_jang_3841",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "chilly_lamarr_7396",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "chilly_lichterman_8729",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "chubby_bardeen_9206",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "chubby_hawking_5127",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "clean_engelbart_5036",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "clean_haslett_3400",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "clean_wescoff_2785",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "clever_blackwell_2056",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "clever_rosalind_3844",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "clumsy_archimedes_8087",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "clumsy_johnson_4510",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "clumsy_torvalds_8873",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "cold_hermann_1159",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "cold_jackson_4265",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "cold_solomon_7553",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "colossal_austin_8025",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "colossal_darwin_6541",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "colossal_goldwasser_7253",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "colossal_jepsen_3009",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "colossal_keller_2736",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "colossal_payne_7944",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "colossal_poincare_6995",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "cool_carson_2268",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "cool_hodgkin_5644",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "cool_lederberg_9542",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "cool_mahavira_2910",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "cool_mirzakhani_5994",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "cool_villani_8047",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "crashing_chatterjee_3738",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "crashing_hofstadter_7593",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "crashing_minsky_2714",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "crashing_noyce_4163",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "crashing_wu_7633",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "creamy_brahmagupta_5949",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "creamy_tesla_2273",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "crooked_bohr_2258",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "crooked_chandrasekhar_1318",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "crooked_fermat_5665",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "crooked_liskov_2880",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "crooked_perlman_7607",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "crooked_rosalind_8577",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "cuddly_hermann_7255",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "cuddly_hofstadter_2274",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "cuddly_lamport_7315",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "cuddly_panini_4354",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "cuddly_poincare_2808",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "curved_dijkstra_8290",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "curved_gagarin_6343",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "curved_jackson_6839",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "damaged_bhabha_1054",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "damaged_dhawan_6818",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "damaged_grothendieck_5154",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "damaged_mendel_8136",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "damaged_mestorf_4637",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "damp_neumann_7855",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "damp_snyder_5369",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "dazzling_hoover_9459",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "dazzling_lumiere_4896",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "dazzling_mestorf_2836",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "dazzling_wilson_4906",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "dead_hellman_9972",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "dead_jennings_3789",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "dead_lamarr_9745",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "dead_solomon_4453",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "deafening_colden_1621",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "deafening_diffie_4356",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "deafening_hermann_7203",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "deafening_ride_8042",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "deep_bohr_8803",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "deep_brahmagupta_7204",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "deep_ellis_2801",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "deep_franklin_7419",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "deep_grothendieck_1740",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "deep_lamport_1604",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "deep_meninsky_1858",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "deep_moser_7758",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "deep_tesla_4421",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "defeated_bell_9163",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "defeated_germain_6443",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "defeated_jones_6832",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "delicious_gould_7683",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "delicious_leakey_9431",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "delicious_ramanujan_3195",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "delightful_gagarin_6087",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "delightful_sutherland_3795",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "dirty_jennings_9266",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "dirty_kalam_9341",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "dirty_mccarthy_9759",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "disgusting_buck_8288",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "disgusting_driscoll_1206",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "disgusting_easley_1309",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "disgusting_heisenberg_6389",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "disgusting_hertz_3044",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "drab_carson_2285",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "drab_poincare_5917",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "dry_ellis_6247",
+   "start_s": 0,
+   "end_s": 44,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "dry_moser_8289",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "eager_thompson_1537",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "eager_vaughan_5810",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "early_cohen_7604",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "few_minsky_9026",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "helpful_shannon_6198",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "train",
+   "recording": "long_thompson_5101",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "early_hofstadter_6460",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "early_keller_3609",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "early_meitner_9059",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "easy_ardinghelli_1083",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "easy_darwin_6120",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "easy_dubinsky_8223",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "easy_grothendieck_9292",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "easy_matsumoto_5922",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "easy_moore_1268",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "easy_ramanujan_3877",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "echoing_lehmann_8002",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "echoing_margulis_3569",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "echoing_roentgen_9455",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "elegant_euler_2349",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "elegant_ganguly_9171",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "elegant_lovelace_2449",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "elegant_nightingale_3844",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "embarrassed_goodall_3166",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "embarrassed_sutherland_7056",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "enough_driscoll_2404",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "enough_lamarr_8963",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "faint_kalam_6952",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "faint_swartz_1095",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "faithful_ganguly_7796",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "faithful_ishizaka_1737",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "famous_bartik_6967",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "famous_bhabha_8275",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "famous_carson_7295",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "famous_cocks_4169",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "famous_euclid_1917",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "famous_goldwasser_3641",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "famous_proskuriakova_3136",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "fancy_black_5099",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "fancy_diffie_9320",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "fancy_ganguly_7706",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "fancy_noether_3605",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "fancy_rosalind_6469",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "fancy_taussig_5456",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "fancy_vaughan_9318",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "fancy_yonath_6232",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "fast_feynman_2489",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "fast_torvalds_5423",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "fast_wright_4533",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "fat_fermi_6434",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "fat_hoover_9921",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "fat_lumiere_9277",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "fat_nobel_2647",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "fat_williams_5113",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "few_lederberg_5049",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "val",
+   "recording": "square_swartz_5300",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "attractive_moore_1850",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "cool_poitras_9284",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "few_roentgen_1114",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fierce_dewdney_7431",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fierce_elgamal_3725",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fierce_greider_9081",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fierce_herschel_4306",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fierce_roentgen_8245",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fit_knuth_3042",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fit_proskuriakova_9819",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fit_ride_2985",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "flabby_dewdney_9227",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "flabby_pike_5150",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "flaky_booth_9896",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "flaky_burnell_6871",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "flaky_elbakyan_7855",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "flaky_mcclintock_7068",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "flaky_rubin_7053",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "flaky_stonebraker_8014",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "flat_darwin_2472",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "flat_faraday_4352",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "flat_neumann_8780",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "flat_rubin_8914",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "flat_wu_6723",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fluffy_hofstadter_3914",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fluffy_johnson_2823",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fluffy_leakey_6029",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fluffy_perlman_4517",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fluffy_tereshkova_8466",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fluffy_wilson_7916",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "freezing_feistel_5936",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "freezing_mclaren_6292",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fresh_antonelli_2697",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fresh_bhaskara_1480",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fresh_chebyshev_4042",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fresh_engelbart_4484",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "fresh_mirzakhani_3826",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "full_antonelli_6603",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "full_goldwasser_3041",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "full_goldwasser_8622",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "future_feistel_5944",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "future_kalam_8280",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "future_khayyam_6694",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gentle_neumann_3217",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gentle_raman_7575",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gentle_ritchie_4438",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gentle_rosalind_8730",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gentle_saha_8500",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gentle_stonebraker_7859",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gentle_tharp_9168",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gifted_mclaren_7614",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gifted_ramanujan_9792",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gigantic_elgamal_8309",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gigantic_hypatia_6900",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gigantic_lamport_5297",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gigantic_robinson_8616",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "glamorous_benz_6464",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "glamorous_blackburn_3633",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "glamorous_chebyshev_9723",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "glamorous_engelbart_4326",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "glamorous_nobel_4654",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "glamorous_saha_2490",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gorgeous_goodall_4394",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gray_ardinghelli_1363",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gray_black_8166",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gray_brattain_5035",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gray_ishizaka_9628",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gray_sanderson_1824",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "gray_williams_1896",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "greasy_kare_6878",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "greasy_lumiere_9936",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "great_euclid_2123",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "great_hamilton_8421",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "great_liskov_5988",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "great_murdock_4962",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "great_pascal_4734",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "green_banach_7814",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "green_gates_6933",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "green_sutherland_3302",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "grumpy_cannon_8913",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "grumpy_golick_2604",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "grumpy_moser_1695",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "hallowed_carson_4088",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "hallowed_cray_2709",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "hallowed_hawking_3408",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "hallowed_mirzakhani_1507",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "handsome_jang_1369",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "handsome_lehmann_4158",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "happy_greider_5397",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "happy_spence_4403",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "harsh_black_6758",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "harsh_chaplygin_9364",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "harsh_dubinsky_7781",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "harsh_elbakyan_4486",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "helpful_chaum_9359",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "helpful_hopper_2337",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "helpful_maxwell_8879",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "helpful_mccarthy_8764",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "helpful_robinson_2382",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "helpful_rosalind_8825",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "helpful_swanson_1647",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "helpless_babbage_4104",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "helpless_banzai_8487",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "helpless_jackson_4238",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "helpless_wu_4056",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "high_cori_9653",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "high_darwin_2032",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "high_taussig_7004",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "hissing_banach_2916",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "hissing_carson_3080",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "hissing_poitras_6536",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "hissing_sammet_4170",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "hollow_bassi_9329",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "hollow_kilby_6202",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "hot_herschel_9495",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "howling_benz_7610",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "howling_faraday_3937",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "huge_hugle_2706",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "hundreds_heisenberg_7326",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "icy_albattani_4769",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "icy_ganguly_5032",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "icy_matsumoto_3217",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "icy_meninsky_1265",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "immense_mendel_4038",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "important_fermi_9325",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "important_gates_2017",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "important_swanson_7790",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "incalculable_wozniak_5015",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "inexpensive_heisenberg_7748",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "inexpensive_hofstadter_4667",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "inexpensive_villani_4841",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "inexpensive_wiles_2836",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "itchy_banzai_3330",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "itchy_euler_2398",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "itchy_grothendieck_2156",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "itchy_haibt_9069",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "itchy_leakey_4461",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "jealous_bardeen_7693",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "jealous_faraday_9326",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "jealous_hofstadter_8171",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "jealous_shockley_5314",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "jealous_tharp_1806",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "jolly_kirch_6175",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "juicy_dewdney_4298",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "juicy_driscoll_9360",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "juicy_elbakyan_6124",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "juicy_hermann_8870",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "juicy_jennings_5378",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "juicy_lewin_4579",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "juicy_mestorf_2005",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "juicy_robinson_5388",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "juicy_roentgen_6755",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "juicy_yonath_2681",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "kind_bhaskara_2680",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "kind_hertz_8525",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "kind_khayyam_2656",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "large_lehmann_6412",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "large_lichterman_1377",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "large_panini_8931",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "large_raman_4247",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "late_archimedes_4338",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "late_diffie_7687",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "late_goldwasser_1421",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "late_jennings_1821",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "late_shannon_4630",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "late_shaw_9002",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "lazy_chatterjee_9668",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "lazy_feistel_5586",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "lazy_jennings_6855",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "lazy_lederberg_8305",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "lazy_mcclintock_9413",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "lazy_stonebraker_6506",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "lazy_williams_5698",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "lemon_austin_5168",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "lemon_stonebraker_6349",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "limited_cocks_6247",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "limited_fermi_6506",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "limited_mclaren_5462",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "limited_stallman_6380",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "little_black_9255",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "little_cori_5354",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "little_driscoll_4278",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "little_leakey_5700",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "little_mcclintock_8233",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "little_torvalds_8115",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "little_volhard_2247",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "lively_brown_1779",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "lively_curran_2115",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "lively_matsumoto_2306",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "long_dubinsky_5623",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "long_elbakyan_9055",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "long_mcnulty_7518",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "long_mendel_2258",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "long_moore_2436",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "long_raman_7795",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "loose_austin_1006",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "loose_jang_9524",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "loose_lamport_3399",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "loose_noether_1706",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "loose_poitras_3612",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "loose_proskuriakova_1617",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "loose_snyder_5712",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "loud_euclid_7273",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "loud_jennings_6618",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "low_einstein_9210",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "low_elgamal_7218",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "low_gates_3184",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "low_swanson_1581",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "magnificent_chaum_9642",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "magnificent_elbakyan_3994",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "magnificent_grothendieck_5824",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "magnificent_hypatia_6355",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "magnificent_jennings_1630",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "magnificent_sanderson_8552",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mammoth_curran_5686",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mammoth_grothendieck_8824",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mammoth_perlman_2648",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mammoth_visvesvaraya_4146",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mammoth_wilson_6660",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mango_ardinghelli_5463",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mango_hertz_6601",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mango_jang_3725",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mango_nash_3819",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "many_lewin_7201",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "many_snyder_8562",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "massive_sinoussi_5993",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mealy_mirzakhani_8716",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "melodic_banzai_9699",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "melodic_chaplygin_6255",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "melodic_kilby_6391",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "melodic_nightingale_9526",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "melodic_ritchie_2530",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "melted_mccarthy_2088",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "melted_meitner_7969",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "melted_swanson_3594",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "microscopic_clarke_6937",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "microscopic_hellman_7905",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "microscopic_hypatia_4254",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "microscopic_mclean_6336",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "microscopic_payne_5487",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "microscopic_solomon_4169",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "millions_ardinghelli_9136",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "millions_dubinsky_8341",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "millions_haslett_8605",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "millions_morse_8221",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "miniature_pare_6788",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "miniature_swartz_6153",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "miniature_wu_9580",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "modern_nash_7143",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "modern_pike_9444",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "modern_tereshkova_8714",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "modern_williams_1783",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "modern_williams_5379",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "modern_wilson_4374",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "moldy_hamilton_3542",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "moldy_hopper_7552",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "moldy_khorana_5061",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "moldy_mcnulty_1179",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "moldy_morse_6011",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "moldy_northcutt_5412",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "most_borg_8214",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mushy_banzai_4893",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mushy_bassi_1121",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mushy_williamson_4837",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mysterious_black_4317",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mysterious_haibt_4529",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mysterious_pascal_4363",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "mysterious_villani_5809",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "narrow_bhabha_1666",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "narrow_curran_4256",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "narrow_goodall_4449",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "narrow_pascal_8362",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "narrow_poitras_7323",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "nervous_sammet_5047",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "nervous_tu_3480",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "nice_faraday_5473",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "nice_yalow_6967",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "noisy_franklin_7369",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "noisy_lewin_6947",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "noisy_mcclintock_7828",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "noisy_shockley_3199",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "noisy_williamson_5745",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "numerous_dewdney_9455",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "numerous_jennings_8176",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "nutritious_antonelli_2283",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "nutritious_goldstine_3266",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "nutritious_panini_7778",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "nutritious_shirley_6096",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "nutritious_snyder_8676",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "nutty_austin_9870",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "nutty_elbakyan_8383",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "nutty_nash_8789",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "obedient_benz_3044",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "obedient_gates_4636",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "obedient_gates_9291",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "obedient_goldwasser_6169",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "obedient_hawking_9521",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "obedient_jang_5673",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "obedient_pike_9938",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "obedient_robinson_2204",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "obnoxious_archimedes_1070",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "obnoxious_chebyshev_5997",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "obnoxious_lichterman_1301",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "obnoxious_liskov_7464",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "obnoxious_pascal_9590",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "obnoxious_wescoff_4619",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "obnoxious_wozniak_1015",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "odd_cray_6561",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "odd_jepsen_7903",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "old-fashioned_babbage_9565",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "old-fashioned_dijkstra_3356",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "old-fashioned_noether_1145",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "old-fashioned_ptolemy_7990",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "old-fashioned_solomon_3643",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "old-fashioned_williams_8726",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "old_ishizaka_2111",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "old_lamarr_5014",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "old_sanderson_2673",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "old_sutherland_4802",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "orange_albattani_1556",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "orange_davinci_1582",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "orange_dirac_6992",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "orange_feynman_2654",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "panicky_bell_5838",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "panicky_clarke_9716",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "panicky_lamport_9845",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "panicky_pascal_7955",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "panicky_turing_6906",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "petite_bohr_7639",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "petite_davinci_4872",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "petite_dhawan_9674",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "petite_swanson_9056",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "pitiful_chatterjee_2720",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "pitiful_goldstine_4585",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "pitiful_ramanujan_6570",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "pitiful_turing_3146",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "plain_dhawan_5882",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "plain_kirch_7810",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "plain_stonebraker_2081",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "plump_keldysh_5331",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "plump_lederberg_7584",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "polite_newton_2128",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "poor_albattani_5094",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "poor_bhabha_6413",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "poor_cannon_6179",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "poor_chatterjee_4875",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "poor_elgamal_5851",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "poor_feynman_7021",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "poor_haibt_4519",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "poor_kapitsa_1293",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "poor_wiles_5185",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "poor_williams_4689",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "powerful_diffie_9241",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "powerful_euclid_9517",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "powerful_gates_2209",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "powerful_germain_7433",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "powerful_merkle_2339",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "powerful_mestorf_8716",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "powerful_stallman_8222",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "powerful_stonebraker_8681",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "powerful_wing_2240",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "prehistoric_burnell_9450",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "prehistoric_hertz_3983",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "prehistoric_jackson_1378",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "prehistoric_tereshkova_1722",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "prehistoric_wright_2765",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "prickly_brahmagupta_9582",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "prickly_shtern_3693",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "proud_brattain_9930",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "proud_khayyam_8672",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "proud_lehmann_6842",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "proud_mcclintock_2985",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "puny_bhabha_9936",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "puny_einstein_9357",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "puny_elbakyan_3701",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "puny_meninsky_4302",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "puny_wright_2470",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "purple_beaver_6211",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "purple_cannon_3578",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "purple_roentgen_5210",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "purple_varahamihira_9362",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "purring_antonelli_7054",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "purring_raman_8629",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "purring_varahamihira_7366",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "putrid_austin_9238",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "putrid_boyd_7321",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "putrid_brahmagupta_4742",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "putrid_ganguly_4515",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "putrid_morse_9159",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "putrid_villani_3165",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "putrid_wozniak_7962",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "quaint_easley_5745",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "quaint_matsumoto_2954",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "quaint_wozniak_1862",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "quick_cori_2952",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "quick_noether_7171",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "quick_ride_5688",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "quiet_herschel_5694",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "quiet_hypatia_2835",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "quiet_khayyam_6405",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "quiet_meninsky_2610",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "quiet_moore_4998",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "quiet_perlman_3607",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "quiet_pike_9106",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rancid_banach_9950",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rancid_khayyam_2380",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rancid_rubin_2751",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rapid_bose_4896",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rapid_nobel_8868",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rapid_ptolemy_5856",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rapid_tesla_3761",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rapid_villani_4120",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rapping_bartik_4777",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rapping_bhaskara_1975",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rapping_kepler_6593",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rapping_lovelace_2948",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rapping_maxwell_2533",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rapping_sinoussi_3244",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rapping_thompson_9062",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "red_meitner_8995",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "refined_bhabha_6170",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "refined_lamarr_7877",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "refined_murdock_8456",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "refined_pike_3268",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "refined_swanson_1832",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "refined_tereshkova_8586",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "repulsive_austin_9268",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "repulsive_banzai_4012",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "repulsive_cori_5200",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "repulsive_mcnulty_3302",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "repulsive_tharp_4995",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rhythmic_margulis_3429",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rhythmic_pascal_9511",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rhythmic_robinson_5175",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rich_elion_8905",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rich_hypatia_3479",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "ripe_almeida_5589",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "ripe_blackburn_7111",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "ripe_driscoll_9573",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "ripe_roentgen_9308",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rotten_booth_5147",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rotten_goldwasser_5063",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rotten_jones_5668",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rotten_poitras_3954",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rough_almeida_1112",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rough_euclid_9055",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rough_hawking_6941",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rough_khorana_7453",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rough_mendel_1451",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rough_mendeleev_7302",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rough_moore_6005",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "rough_noyce_2521",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "round_bartik_9230",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "round_jang_5066",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "round_montalcini_5818",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "round_visvesvaraya_3719",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "salmon_chaplygin_9398",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "salmon_ishizaka_9653",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "salmon_noyce_1976",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "salmon_pasteur_5822",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "salty_kepler_5581",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "salty_sammet_1443",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "savory_poitras_3583",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scarce_elgamal_1586",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scarce_euclid_6437",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scarce_swirles_9142",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scary_euclid_2403",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scary_ganguly_6326",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scary_rhodes_5623",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scary_sinoussi_9253",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scrawny_chaplygin_5457",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scrawny_cori_4717",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scrawny_cori_9101",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scrawny_diffie_6021",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scrawny_hofstadter_4436",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scrawny_shannon_5429",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scrawny_villani_5376",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "screeching_banach_6318",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "screeching_knuth_9324",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scruffy_cartwright_2202",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scruffy_curran_8560",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scruffy_dubinsky_4676",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scruffy_grothendieck_8768",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scruffy_montalcini_8079",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scruffy_morse_3437",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "scruffy_poincare_2451",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shaggy_hopper_6895",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shaggy_khayyam_5538",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shaggy_sammet_8863",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shaggy_spence_8599",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shaggy_swirles_7269",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shaggy_williams_1787",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shallow_cray_7506",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shallow_galois_1106",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shallow_kapitsa_7026",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shallow_wozniak_5847",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shapely_borg_3133",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shapely_heisenberg_4072",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shapely_mcnulty_9679",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sharp_tharp_1366",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "short_almeida_1527",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "short_bartik_1420",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "short_vaughan_3863",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shrilling_allen_6176",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shrilling_chebyshev_7456",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shrilling_roentgen_6865",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shrilling_wescoff_5373",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shy_cartwright_6089",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shy_curran_5629",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shy_goodall_8197",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shy_hertz_3116",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shy_lichterman_3211",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shy_mccarthy_4876",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "shy_visvesvaraya_3740",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "silly_clarke_3457",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "silly_feistel_9355",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "silly_haslett_7194",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "silly_jennings_7826",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "silly_leakey_7408",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "skinny_saha_7850",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "slimy_blackburn_5595",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "slimy_keldysh_8451",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "slimy_montalcini_5345",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "slimy_proskuriakova_6115",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "slow_dewdney_5072",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "slow_mendel_8259",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "small_banach_8005",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "small_khayyam_9771",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "small_nash_4450",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "small_nightingale_2171",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "small_panini_2612",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "small_poitras_5400",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "small_sinoussi_9141",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "some_ptolemy_9367",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sour_perlman_8113",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sour_stallman_8094",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sour_swanson_3395",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sparse_archimedes_1798",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sparse_buck_8503",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sparse_clarke_1817",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sparse_easley_8998",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sparse_elion_4993",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sparse_knuth_6296",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sparse_mirzakhani_1949",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sparse_napier_7824",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sparse_wu_1911",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "spicy_chatterjee_8438",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "spicy_rhodes_3774",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "spicy_sammet_8328",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "spicy_sinoussi_6097",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "spicy_taussig_2308",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "spoiled_margulis_5742",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "spoiled_shtern_6244",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "spoiled_swirles_2234",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "square_minsky_7296",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "square_northcutt_2270",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "square_villani_2464",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "squeaking_cannon_3071",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "squeaking_ganguly_5519",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "squeaking_gould_9778",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "squeaking_newton_5218",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "squeaking_noether_3228",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "stale_hypatia_6234",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "stale_mclaren_1970",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "stale_shtern_1969",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "stale_tereshkova_9112",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "steep_dhawan_5161",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "steep_easley_4947",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "steep_johnson_5573",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "steep_neumann_7110",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "steep_thompson_4668",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "steep_tu_8683",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "steep_yonath_3475",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sticky_bartik_8506",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sticky_booth_5441",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sticky_haibt_5393",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sticky_heyrovsky_8849",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sticky_kilby_1306",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sticky_shaw_3910",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "stocky_dubinsky_3154",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "stocky_taussig_6769",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "stocky_zhukovsky_9270",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "straight_hellman_1789",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "straight_lalande_3616",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "strong_agnesi_8853",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "strong_austin_6909",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "strong_nash_1499",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "substantial_blackburn_2058",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "substantial_heisenberg_7117",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "substantial_maxwell_2091",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sweet_feistel_4913",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sweet_fermi_9306",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sweet_margulis_3704",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sweet_moore_3212",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sweet_ride_8496",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "sweet_wing_3354",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "swift_meitner_7978",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "swift_pike_9155",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tall_carson_5938",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tangy_germain_9312",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tangy_rhodes_6419",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tangy_shockley_1034",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tangy_turing_7603",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tangy_varahamihira_4400",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tart_curran_4755",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tart_dubinsky_1142",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tart_hawking_9544",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tart_shaw_5530",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tasteless_brahmagupta_2287",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tasteless_germain_2984",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tasteless_hawking_9909",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tasteless_morse_7514",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tasteless_sinoussi_2971",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tasty_antonelli_3481",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tasty_goodall_1849",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tasty_swartz_6906",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "teeny_johnson_1463",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "teeny_mendel_9979",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tender_cannon_1523",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tender_dijkstra_6382",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tender_kilby_4166",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tender_leavitt_9100",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tender_lewin_4174",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tender_shannon_6593",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "thankful_clarke_9389",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "thankful_elion_2702",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "thankful_gauss_1066",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "thankful_margulis_5667",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "thankful_mayer_4782",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "thoughtless_khorana_3650",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "thoughtless_nash_7227",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "thoughtless_ride_8093",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "thousands_euclid_9379",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "thundering_beaver_1140",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "thundering_kilby_7822",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "thundering_lumiere_9930",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "thundering_pasteur_4288",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tight_beaver_4447",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tinkling_montalcini_9315",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tinkling_noether_4752",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tinkling_spence_5452",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tinkling_stallman_8113",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tinkling_wozniak_6167",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tiny_blackwell_3561",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tiny_dewdney_1318",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tiny_dubinsky_4920",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tiny_elgamal_3428",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "tiny_murdock_4544",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "ugly_hofstadter_6944",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "ugly_lumiere_9443",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "uneven_agnesi_7478",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "uneven_ardinghelli_4621",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "uneven_cannon_9489",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "uneven_cray_9106",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "uneven_gagarin_9548",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "unimportant_lichterman_1131",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "uninterested_curran_6388",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "uninterested_mirzakhani_8315",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "uninterested_nash_9874",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "uninterested_shockley_9986",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "uninterested_swirles_1840",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "unkempt_blackwell_1291",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "unkempt_knuth_2542",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "unkempt_morse_3365",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "unkempt_shockley_5433",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "unkempt_solomon_3604",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "unkempt_tu_6222",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "unkempt_wing_4340",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "unsightly_hoover_5346",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "unsightly_liskov_9275",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "unsightly_napier_1048",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "uptight_bhaskara_4275",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "uptight_borg_1353",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "uptight_chebyshev_9570",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "uptight_pasteur_8035",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "uptight_poitras_4103",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "vast_banach_5725",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "vast_goldberg_3722",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "vast_lamport_8434",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "vast_noyce_6265",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "victorious_blackwell_1675",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "victorious_faraday_6102",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "victorious_robinson_7066",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wailing_bohr_4669",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wailing_bose_9571",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wailing_chatelet_2584",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wailing_torvalds_1460",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wailing_visvesvaraya_5442",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wailing_wright_4570",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "warm_beaver_7371",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "warm_bhaskara_9288",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "warm_black_3750",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "warm_ishizaka_2685",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "warm_noether_8101",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "warm_perlman_6941",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "warm_saha_1037",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "warm_tu_5113",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "weak_noether_2741",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "weak_shirley_4391",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "weak_torvalds_3132",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wet_bose_5960",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wet_cannon_1678",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wet_cocks_3124",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wet_shockley_6950",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "whining_ardinghelli_7805",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "whining_hodgkin_4129",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "whining_thompson_8956",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "whining_wilson_6193",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "whispering_easley_9372",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "whispering_morse_2950",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "whispering_nash_5262",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "whispering_wu_6819",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "whispering_zhukovsky_9587",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "white_mccarthy_4207",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "white_tharp_8930",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "white_volhard_3904",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wide_albattani_5140",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wide_borg_6992",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wide_dewdney_1885",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wide_hawking_5412",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wide_northcutt_7761",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "witty_mclean_4112",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "witty_shannon_5332",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wonderful_euler_7757",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wonderful_lovelace_8719",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wonderful_shtern_7268",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wooden_almeida_4644",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wooden_elion_6539",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wooden_hodgkin_2924",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wooden_ptolemy_2594",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "worried_bassi_4814",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "worried_ellis_5466",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wrong_goldstine_8318",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wrong_hawking_7301",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wrong_hellman_9883",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wrong_hofstadter_6237",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wrong_joliot_6554",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wrong_mclaren_8823",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wrong_moser_2412",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "wrong_northcutt_7738",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "yellow_cocks_9487",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "yellow_ganguly_2398",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "yellow_proskuriakova_4879",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "yellow_ride_2438",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "yellow_sutherland_6571",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "young_chaum_4385",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "young_stallman_9153",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "yummy_khorana_8379",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "zealous_golick_7842",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "zealous_kirch_8184",
+   "start_s": 0,
+   "end_s": 45,
+   "exploit_s": null
+  },
+  {
+   "split": "test",
+   "recording": "aggressive_snyder_1122",
+   "start_s": 0,
+   "end_s": 18,
+   "exploit_s": 5
+  },
+  {
+   "split": "test",
+   "recording": "agreeable_bhaskara_7268",
+   "start_s": 0,
+   "end_s": 18,
+   "exploit_s": 9
+  },
+  {
+   "split": "test",
+   "recording": "ancient_keller_8759",
+   "start_s": 0,
+   "end_s": 19,
+   "exploit_s": 9
+  },
+  {
+   "split": "test",
+   "recording": "angry_shannon_4824",
+   "start_s": 0,
+   "end_s": 20,
+   "exploit_s": 9
+  },
+  {
+   "split": "test",
+   "recording": "attractive_taussig_9420",
+   "start_s": 0,
+   "end_s": 14,
+   "exploit_s": 7
+  },
+  {
+   "split": "test",
+   "recording": "big_ardinghelli_6563",
+   "start_s": 0,
+   "end_s": 12,
+   "exploit_s": 6
+  },
+  {
+   "split": "test",
+   "recording": "blue_wiles_2586",
+   "start_s": 0,
+   "end_s": 15,
+   "exploit_s": 7
+  },
+  {
+   "split": "test",
+   "recording": "breezy_bohr_7907",
+   "start_s": 0,
+   "end_s": 26,
+   "exploit_s": 13
+  },
+  {
+   "split": "test",
+   "recording": "brief_wozniak_5737",
+   "start_s": 0,
+   "end_s": 23,
+   "exploit_s": 11
+  },
+  {
+   "split": "test",
+   "recording": "broad_yonath_3601",
+   "start_s": 0,
+   "end_s": 15,
+   "exploit_s": 9
+  },
+  {
+   "split": "test",
+   "recording": "bumpy_ellis_1535",
+   "start_s": 0,
+   "end_s": 15,
+   "exploit_s": 7
+  },
+  {
+   "split": "test",
+   "recording": "clever_kalam_3177",
+   "start_s": 0,
+   "end_s": 11,
+   "exploit_s": 4
+  },
+  {
+   "split": "test",
+   "recording": "clever_raman_8375",
+   "start_s": 0,
+   "end_s": 19,
+   "exploit_s": 7
+  },
+  {
+   "split": "test",
+   "recording": "clumsy_mendeleev_1185",
+   "start_s": 0,
+   "end_s": 16,
+   "exploit_s": 9
+  },
+  {
+   "split": "test",
+   "recording": "crooked_kepler_7706",
+   "start_s": 0,
+   "end_s": 22,
+   "exploit_s": 11
+  },
+  {
+   "split": "test",
+   "recording": "crooked_shannon_3538",
+   "start_s": 0,
+   "end_s": 17,
+   "exploit_s": 4
+  },
+  {
+   "split": "test",
+   "recording": "cuddly_herschel_3392",
+   "start_s": 0,
+   "end_s": 11,
+   "exploit_s": 5
+  },
+  {
+   "split": "test",
+   "recording": "curved_aryabhata_4170",
+   "start_s": 0,
+   "end_s": 18,
+   "exploit_s": 3
+  },
+  {
+   "split": "test",
+   "recording": "deafening_elgamal_4773",
+   "start_s": 0,
+   "end_s": 21,
+   "exploit_s": 7
+  },
+  {
+   "split": "test",
+   "recording": "dirty_moser_8606",
+   "start_s": 0,
+   "end_s": 19,
+   "exploit_s": 11
+  },
+  {
+   "split": "test",
+   "recording": "dry_ganguly_6235",
+   "start_s": 0,
+   "end_s": 23,
+   "exploit_s": 10
+  },
+  {
+   "split": "test",
+   "recording": "early_poitras_6660",
+   "start_s": 0,
+   "end_s": 16,
+   "exploit_s": 10
+  },
+  {
+   "split": "test",
+   "recording": "echoing_driscoll_4331",
+   "start_s": 0,
+   "end_s": 20,
+   "exploit_s": 12
+  },
+  {
+   "split": "test",
+   "recording": "echoing_feynman_4252",
+   "start_s": 0,
+   "end_s": 21,
+   "exploit_s": 8
+  },
+  {
+   "split": "test",
+   "recording": "fancy_hopper_8417",
+   "start_s": 0,
+   "end_s": 16,
+   "exploit_s": 9
+  },
+  {
+   "split": "test",
+   "recording": "fit_diffie_4644",
+   "start_s": 0,
+   "end_s": 22,
+   "exploit_s": 7
+  },
+  {
+   "split": "test",
+   "recording": "flabby_hawking_6429",
+   "start_s": 0,
+   "end_s": 19,
+   "exploit_s": 5
+  },
+  {
+   "split": "test",
+   "recording": "flat_mirzakhani_7770",
+   "start_s": 0,
+   "end_s": 12,
+   "exploit_s": 5
+  },
+  {
+   "split": "test",
+   "recording": "fluffy_hellman_6508",
+   "start_s": 0,
+   "end_s": 23,
+   "exploit_s": 10
+  },
+  {
+   "split": "test",
+   "recording": "fresh_easley_1554",
+   "start_s": 0,
+   "end_s": 21,
+   "exploit_s": 10
+  },
+  {
+   "split": "test",
+   "recording": "fresh_kapitsa_7456",
+   "start_s": 0,
+   "end_s": 21,
+   "exploit_s": 8
+  },
+  {
+   "split": "test",
+   "recording": "fresh_mestorf_7068",
+   "start_s": 0,
+   "end_s": 19,
+   "exploit_s": 12
+  },
+  {
+   "split": "test",
+   "recording": "gentle_ptolemy_6967",
+   "start_s": 0,
+   "end_s": 24,
+   "exploit_s": 10
+  },
+  {
+   "split": "test",
+   "recording": "gifted_hopper_8309",
+   "start_s": 0,
+   "end_s": 25,
+   "exploit_s": 12
+  },
+  {
+   "split": "test",
+   "recording": "gigantic_cohen_6125",
+   "start_s": 0,
+   "end_s": 16,
+   "exploit_s": 7
+  },
+  {
+   "split": "test",
+   "recording": "glamorous_diffie_1040",
+   "start_s": 0,
+   "end_s": 12,
+   "exploit_s": 6
+  },
+  {
+   "split": "test",
+   "recording": "glamorous_rosalind_5613",
+   "start_s": 0,
+   "end_s": 14,
+   "exploit_s": 5
+  },
+  {
+   "split": "test",
+   "recording": "grumpy_poitras_2198",
+   "start_s": 0,
+   "end_s": 16,
+   "exploit_s": 9
+  },
+  {
+   "split": "test",
+   "recording": "hallowed_colden_7026",
+   "start_s": 0,
+   "end_s": 20,
+   "exploit_s": 7
+  },
+  {
+   "split": "test",
+   "recording": "hallowed_napier_8125",
+   "start_s": 0,
+   "end_s": 20,
+   "exploit_s": 13
+  },
+  {
+   "split": "test",
+   "recording": "handsome_feynman_2689",
+   "start_s": 0,
+   "end_s": 26,
+   "exploit_s": 11
+  },
+  {
+   "split": "test",
+   "recording": "helpful_shtern_6107",
+   "start_s": 0,
+   "end_s": 18,
+   "exploit_s": 3
+  },
+  {
+   "split": "test",
+   "recording": "helpless_kirch_1576",
+   "start_s": 0,
+   "end_s": 19,
+   "exploit_s": 10
+  },
+  {
+   "split": "test",
+   "recording": "high_shirley_7166",
+   "start_s": 0,
+   "end_s": 20,
+   "exploit_s": 7
+  },
+  {
+   "split": "test",
+   "recording": "icy_shockley_9576",
+   "start_s": 0,
+   "end_s": 21,
+   "exploit_s": 8
+  },
+  {
+   "split": "test",
+   "recording": "immense_torvalds_2431",
+   "start_s": 0,
+   "end_s": 19,
+   "exploit_s": 12
+  },
+  {
+   "split": "test",
+   "recording": "important_hoover_2672",
+   "start_s": 0,
+   "end_s": 18,
+   "exploit_s": 3
+  },
+  {
+   "split": "test",
+   "recording": "incalculable_hopper_2850",
+   "start_s": 0,
+   "end_s": 17,
+   "exploit_s": 4
+  },
+  {
+   "split": "test",
+   "recording": "inexpensive_booth_3584",
+   "start_s": 0,
+   "end_s": 16,
+   "exploit_s": 4
+  },
+  {
+   "split": "test",
+   "recording": "itchy_lamarr_6245",
+   "start_s": 0,
+   "end_s": 20,
+   "exploit_s": 13
+  },
+  {
+   "split": "test",
+   "recording": "jolly_rhodes_4696",
+   "start_s": 0,
+   "end_s": 22,
+   "exploit_s": 7
+  },
+  {
+   "split": "test",
+   "recording": "large_poincare_8537",
+   "start_s": 0,
+   "end_s": 27,
+   "exploit_s": 14
+  },
+  {
+   "split": "test",
+   "recording": "late_ganguly_6249",
+   "start_s": 0,
+   "end_s": 19,
+   "exploit_s": 6
+  },
+  {
+   "split": "test",
+   "recording": "loose_yonath_2804",
+   "start_s": 0,
+   "end_s": 10,
+   "exploit_s": 4
+  },
+  {
+   "split": "test",
+   "recording": "loud_jepsen_7614",
+   "start_s": 0,
+   "end_s": 17,
+   "exploit_s": 6
+  },
+  {
+   "split": "test",
+   "recording": "magnificent_turing_3445",
+   "start_s": 0,
+   "end_s": 17,
+   "exploit_s": 7
+  },
+  {
+   "split": "test",
+   "recording": "mango_khayyam_6014",
+   "start_s": 0,
+   "end_s": 19,
+   "exploit_s": 13
+  },
+  {
+   "split": "test",
+   "recording": "massive_mccarthy_1299",
+   "start_s": 0,
+   "end_s": 17,
+   "exploit_s": 4
+  },
+  {
+   "split": "test",
+   "recording": "melted_stonebraker_6385",
+   "start_s": 0,
+   "end_s": 12,
+   "exploit_s": 6
+  },
+  {
+   "split": "test",
+   "recording": "melted_torvalds_2339",
+   "start_s": 0,
+   "end_s": 13,
+   "exploit_s": 6
+  },
+  {
+   "split": "test",
+   "recording": "microscopic_antonelli_9787",
+   "start_s": 0,
+   "end_s": 16,
+   "exploit_s": 10
+  },
+  {
+   "split": "test",
+   "recording": "microscopic_chebyshev_5805",
+   "start_s": 0,
+   "end_s": 22,
+   "exploit_s": 8
+  },
+  {
+   "split": "test",
+   "recording": "miniature_jackson_7222",
+   "start_s": 0,
+   "end_s": 23,
+   "exploit_s": 11
+  },
+  {
+   "split": "test",
+   "recording": "modern_rhodes_4277",
+   "start_s": 0,
+   "end_s": 24,
+   "exploit_s": 14
+  },
+  {
+   "split": "test",
+   "recording": "mushy_wescoff_8958",
+   "start_s": 0,
+   "end_s": 26,
+   "exploit_s": 13
+  },
+  {
+   "split": "test",
+   "recording": "nervous_lehmann_4863",
+   "start_s": 0,
+   "end_s": 27,
+   "exploit_s": 14
+  },
+  {
+   "split": "test",
+   "recording": "noisy_beaver_6763",
+   "start_s": 0,
+   "end_s": 19,
+   "exploit_s": 6
+  },
+  {
+   "split": "test",
+   "recording": "noisy_meninsky_7242",
+   "start_s": 0,
+   "end_s": 23,
+   "exploit_s": 10
+  },
+  {
+   "split": "test",
+   "recording": "obnoxious_almeida_3514",
+   "start_s": 0,
+   "end_s": 26,
+   "exploit_s": 12
+  },
+  {
+   "split": "test",
+   "recording": "old_tesla_3579",
+   "start_s": 0,
+   "end_s": 12,
+   "exploit_s": 5
+  },
+  {
+   "split": "test",
+   "recording": "old_volhard_3009",
+   "start_s": 0,
+   "end_s": 18,
+   "exploit_s": 10
+  },
+  {
+   "split": "test",
+   "recording": "panicky_matsumoto_3850",
+   "start_s": 0,
+   "end_s": 20,
+   "exploit_s": 4
+  },
+  {
+   "split": "test",
+   "recording": "poor_wilson_6071",
+   "start_s": 0,
+   "end_s": 10,
+   "exploit_s": 4
+  },
+  {
+   "split": "test",
+   "recording": "powerful_hoover_9726",
+   "start_s": 0,
+   "end_s": 18,
+   "exploit_s": 10
+  },
+  {
+   "split": "test",
+   "recording": "prickly_albattani_8711",
+   "start_s": 0,
+   "end_s": 23,
+   "exploit_s": 9
+  },
+  {
+   "split": "test",
+   "recording": "prickly_kare_7296",
+   "start_s": 0,
+   "end_s": 23,
+   "exploit_s": 11
+  },
+  {
+   "split": "test",
+   "recording": "purple_raman_9275",
+   "start_s": 0,
+   "end_s": 24,
+   "exploit_s": 11
+  },
+  {
+   "split": "test",
+   "recording": "putrid_hoover_2440",
+   "start_s": 0,
+   "end_s": 22,
+   "exploit_s": 9
+  },
+  {
+   "split": "test",
+   "recording": "putrid_rosalind_9255",
+   "start_s": 0,
+   "end_s": 16,
+   "exploit_s": 10
+  },
+  {
+   "split": "test",
+   "recording": "quaint_meitner_2637",
+   "start_s": 0,
+   "end_s": 21,
+   "exploit_s": 7
+  },
+  {
+   "split": "test",
+   "recording": "quick_hertz_3799",
+   "start_s": 0,
+   "end_s": 20,
+   "exploit_s": 11
+  },
+  {
+   "split": "test",
+   "recording": "quick_turing_3062",
+   "start_s": 0,
+   "end_s": 27,
+   "exploit_s": 12
+  },
+  {
+   "split": "test",
+   "recording": "quiet_tharp_8662",
+   "start_s": 0,
+   "end_s": 18,
+   "exploit_s": 8
+  },
+  {
+   "split": "test",
+   "recording": "rapid_morse_8170",
+   "start_s": 0,
+   "end_s": 26,
+   "exploit_s": 11
+  },
+  {
+   "split": "test",
+   "recording": "rapping_chaplygin_9022",
+   "start_s": 0,
+   "end_s": 23,
+   "exploit_s": 7
+  },
+  {
+   "split": "test",
+   "recording": "red_kare_7282",
+   "start_s": 0,
+   "end_s": 19,
+   "exploit_s": 12
+  },
+  {
+   "split": "test",
+   "recording": "refined_euclid_1139",
+   "start_s": 0,
+   "end_s": 27,
+   "exploit_s": 14
+  },
+  {
+   "split": "test",
+   "recording": "repulsive_dhawan_9117",
+   "start_s": 0,
+   "end_s": 21,
+   "exploit_s": 5
+  },
+  {
+   "split": "test",
+   "recording": "rotten_lehmann_7963",
+   "start_s": 0,
+   "end_s": 20,
+   "exploit_s": 8
+  },
+  {
+   "split": "test",
+   "recording": "rotten_lumiere_4107",
+   "start_s": 0,
+   "end_s": 21,
+   "exploit_s": 8
+  },
+  {
+   "split": "test",
+   "recording": "rough_black_7539",
+   "start_s": 0,
+   "end_s": 11,
+   "exploit_s": 4
+  },
+  {
+   "split": "test",
+   "recording": "scarce_driscoll_2608",
+   "start_s": 0,
+   "end_s": 20,
+   "exploit_s": 11
+  },
+  {
+   "split": "test",
+   "recording": "scary_bardeen_2174",
+   "start_s": 0,
+   "end_s": 21,
+   "exploit_s": 8
+  },
+  {
+   "split": "test",
+   "recording": "scruffy_benz_2891",
+   "start_s": 0,
+   "end_s": 24,
+   "exploit_s": 9
+  },
+  {
+   "split": "test",
+   "recording": "shy_hofstadter_4015",
+   "start_s": 0,
+   "end_s": 11,
+   "exploit_s": 4
+  },
+  {
+   "split": "test",
+   "recording": "silly_chaum_4821",
+   "start_s": 0,
+   "end_s": 19,
+   "exploit_s": 9
+  },
+  {
+   "split": "test",
+   "recording": "spicy_cray_3193",
+   "start_s": 0,
+   "end_s": 25,
+   "exploit_s": 13
+  },
+  {
+   "split": "test",
+   "recording": "spicy_driscoll_2633",
+   "start_s": 0,
+   "end_s": 20,
+   "exploit_s": 9
+  },
+  {
+   "split": "test",
+   "recording": "stale_keldysh_4071",
+   "start_s": 0,
+   "end_s": 22,
+   "exploit_s": 10
+  },
+  {
+   "split": "test",
+   "recording": "swift_roentgen_4628",
+   "start_s": 0,
+   "end_s": 22,
+   "exploit_s": 10
+  },
+  {
+   "split": "test",
+   "recording": "tall_burnell_2960",
+   "start_s": 0,
+   "end_s": 29,
+   "exploit_s": 14
+  },
+  {
+   "split": "test",
+   "recording": "tasty_neumann_2617",
+   "start_s": 0,
+   "end_s": 14,
+   "exploit_s": 4
+  },
+  {
+   "split": "test",
+   "recording": "teeny_banach_6076",
+   "start_s": 0,
+   "end_s": 24,
+   "exploit_s": 14
+  },
+  {
+   "split": "test",
+   "recording": "thoughtless_keldysh_5984",
+   "start_s": 0,
+   "end_s": 21,
+   "exploit_s": 11
+  },
+  {
+   "split": "test",
+   "recording": "thoughtless_mayer_4233",
+   "start_s": 0,
+   "end_s": 11,
+   "exploit_s": 4
+  },
+  {
+   "split": "test",
+   "recording": "thundering_gould_7890",
+   "start_s": 0,
+   "end_s": 10,
+   "exploit_s": 4
+  },
+  {
+   "split": "test",
+   "recording": "thundering_knuth_7971",
+   "start_s": 0,
+   "end_s": 16,
+   "exploit_s": 8
+  },
+  {
+   "split": "test",
+   "recording": "tight_darwin_8717",
+   "start_s": 0,
+   "end_s": 16,
+   "exploit_s": 9
+  },
+  {
+   "split": "test",
+   "recording": "unimportant_jennings_6038",
+   "start_s": 0,
+   "end_s": 20,
+   "exploit_s": 6
+  },
+  {
+   "split": "test",
+   "recording": "wet_knuth_7624",
+   "start_s": 0,
+   "end_s": 28,
+   "exploit_s": 13
+  },
+  {
+   "split": "test",
+   "recording": "whining_mirzakhani_4810",
+   "start_s": 0,
+   "end_s": 15,
+   "exploit_s": 5
+  },
+  {
+   "split": "test",
+   "recording": "whining_yalow_6788",
+   "start_s": 0,
+   "end_s": 24,
+   "exploit_s": 10
+  },
+  {
+   "split": "test",
+   "recording": "whispering_rosalind_7106",
+   "start_s": 0,
+   "end_s": 27,
+   "exploit_s": 11
+  },
+  {
+   "split": "test",
+   "recording": "whispering_shockley_6586",
+   "start_s": 0,
+   "end_s": 29,
+   "exploit_s": 13
+  },
+  {
+   "split": "test",
+   "recording": "white_pascal_5891",
+   "start_s": 0,
+   "end_s": 25,
+   "exploit_s": 9
+  },
+  {
+   "split": "test",
+   "recording": "wonderful_visvesvaraya_7267",
+   "start_s": 0,
+   "end_s": 28,
+   "exploit_s": 12
+  },
+  {
+   "split": "test",
+   "recording": "young_taussig_7489",
+   "start_s": 0,
+   "end_s": 17,
+   "exploit_s": 8
+  },
+  {
+   "split": "test",
+   "recording": "zealous_cartwright_9299",
+   "start_s": 0,
+   "end_s": 21,
+   "exploit_s": 8
+  }
+ ],
+ "train_windows": 8999,
+ "val_windows": 2250,
+ "test_windows": 36051,
+ "test_attack_windows": 1291
+}
